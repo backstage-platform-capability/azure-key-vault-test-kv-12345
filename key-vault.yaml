@@ -1,0 +1,15 @@
+key_vault_name: test-kv-12345
+resource_group_name: test-rg-12345
+sku_name: standard
+soft_delete_retention_days: 7
+purge_protection_enabled: true
+enable_rbac_authorization: true
+
+network:
+  default_action: Allow
+  bypass: AzureServices
+
+rbac:
+  role_definition_name: Key Vault Crypto User
+  user_names: 
+  group_names: 
